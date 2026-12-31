@@ -1,0 +1,9 @@
+# xread's engine: what it needs to run. The tests need requirements-dev.txt too.
+pypdfium2==5.13.0
+python-pptx==1.0.2
+openpyxl==3.1.5
+xlrd==2.0.2   # old Excel files (.xls .xlt) read without Excel
+markdownify==1.2.3
+beautifulsoup4==4.15.0
+pillow==12.3.0
+pywin32==312; sys_platform == "win32"   # Microsoft Office over COM (page images and conversion); optional elsewhere

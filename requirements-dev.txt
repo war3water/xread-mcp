@@ -1,0 +1,5 @@
+# to work on xread: the engine's packages and the test runner
+# uv venv .venv --python 3.14 --allow-existing && uv pip install -r requirements-dev.txt --python .venv
+-r engine/requirements.txt
+pytest==9.1.1
+python-docx==1.2.0
